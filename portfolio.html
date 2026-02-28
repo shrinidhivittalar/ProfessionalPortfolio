@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrinidhi Vittala R | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <!-- Prevent dark-mode flash -->
+  <script>
+    (function(){var s=localStorage.getItem('theme'),p=window.matchMedia('(prefers-color-scheme: dark)').matches;if(s==='dark'||(s===null&&p))document.documentElement.setAttribute('data-theme','dark');})();
+  </script>
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header id="top">
+    <div class="nav-container">
+      <div class="logo">Shrinidhi<span></span></div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#references">References</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">— Portfolio / 2026</p>
+      <h1 class="hero-name">Shrinidhi Vittala R</h1>
+      <h2 class="hero-role">Information Science Student &amp; Aspiring Developer</h2>
+      <p class="hero-sub">
+        Third-year IS student at <strong>Jyothy Institute of Technology</strong> passionate about
+        building meaningful software.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:shrinidhi@example.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/yourusername" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+    <div class="hero-graphic">
+      <div class="avatar-circle"><span>SV</span></div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-strip" aria-hidden="true">
+    <div class="ticker-inner">
+      <span>Information Science</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Full Stack Development</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Machine Learning</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>UI&nbsp;/&nbsp;UX Design</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Open Source</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Bengaluru, India</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Available 2026</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <!-- duplicate for seamless loop -->
+      <span>Information Science</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Full Stack Development</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Machine Learning</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>UI&nbsp;/&nbsp;UX Design</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Open Source</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Bengaluru, India</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Available 2026</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">01 /</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a third-year <strong>Information Science &amp; Engineering</strong> student at
+            Jyothy Institute of Technology, Bengaluru. I'm passionate about full-stack
+            development, artificial intelligence, and building clean, user-friendly applications.
+          </p>
+          <p>
+            When I'm not coding, I enjoy exploring new technologies, contributing to open-source
+            projects, and solving algorithmic challenges. I believe in writing code that is not
+            just functional but also readable and maintainable.
+          </p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:1.2rem;display:inline-block;">
+            Let's Connect
+          </a>
+        </div>
+        <div class="about-cards">
+          <div class="info-card"><i class="fa-solid fa-graduation-cap"></i><span>B.E. Information Science</span></div>
+          <div class="info-card"><i class="fa-solid fa-building-columns"></i><span>Jyothy Institute of Technology</span></div>
+          <div class="info-card"><i class="fa-solid fa-calendar"></i><span>3rd Year (2022–2026)</span></div>
+          <div class="info-card"><i class="fa-solid fa-location-dot"></i><span>Bengaluru, India</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">02 /</span> Skills</h2>
+      <div class="skills-categories">
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-code"></i> Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">C / C++</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-layer-group"></i> Web Technologies</h3>
+          <div class="skill-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-robot"></i> AI / Data</h3>
+          <div class="skill-tags">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Scikit-learn</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3><i class="fa-solid fa-wrench"></i> Tools &amp; Platforms</h3>
+          <div class="skill-tags">
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Linux</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-strip ticker-strip--inv" aria-hidden="true">
+    <div class="ticker-inner ticker-inner--rev">
+      <span>Python</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>JavaScript</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>React.js</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Node.js</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>MySQL</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Git &amp; GitHub</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Linux</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Scikit-learn</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <!-- duplicate -->
+      <span>Python</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>JavaScript</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>React.js</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Node.js</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>MySQL</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Git &amp; GitHub</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Linux</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+      <span>Scikit-learn</span><span class="dot">&nbsp;&mdash;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">03 /</span> Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>AI Chatbot</h3>
+          <p>A conversational AI chatbot built with Python and NLP techniques, capable of answering FAQs and performing basic task automation.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Python</span>
+            <span class="tag tag-sm">NLP</span>
+            <span class="tag tag-sm">Flask</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn btn-sm"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="btn btn-sm btn-outline-sm">Live Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-store"></i></div>
+          <h3>E-Commerce Web App</h3>
+          <p>A full-stack e-commerce platform with product listing, cart management, user authentication, and an admin dashboard.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">React</span>
+            <span class="tag tag-sm">Node.js</span>
+            <span class="tag tag-sm">MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn btn-sm"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="btn btn-sm btn-outline-sm">Live Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Student Performance Predictor</h3>
+          <p>A machine learning model that predicts student exam scores based on study patterns and historical data, with 88% accuracy.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Python</span>
+            <span class="tag tag-sm">Scikit-learn</span>
+            <span class="tag tag-sm">Pandas</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn btn-sm"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="btn btn-sm btn-outline-sm">Report</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">04 /</span> Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Web Development Intern</h3>
+              <span class="timeline-badge">Jun 2025 – Aug 2025</span>
+            </div>
+            <h4><i class="fa-solid fa-building"></i> XYZ Tech Solutions, Bengaluru</h4>
+            <ul>
+              <li>Developed and maintained responsive front-end components using HTML, CSS, and JavaScript.</li>
+              <li>Collaborated with the backend team to integrate REST APIs.</li>
+              <li>Improved page load performance by 25% through code optimization.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Python Programming Intern</h3>
+              <span class="timeline-badge">Dec 2024 – Jan 2025</span>
+            </div>
+            <h4><i class="fa-solid fa-building"></i> ABC Analytics Pvt. Ltd.</h4>
+            <ul>
+              <li>Wrote Python scripts to automate data cleaning and preprocessing workflows.</li>
+              <li>Assisted in building a dashboard to visualize sales data using Matplotlib and Pandas.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">05 /</span> Education</h2>
+      <div class="edu-cards">
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+          <div class="edu-body">
+            <h3>B.E. – Information Science &amp; Engineering</h3>
+            <h4>Jyothy Institute of Technology, Bengaluru</h4>
+            <p>Visvesvaraya Technological University (VTU)</p>
+            <div class="edu-meta">
+              <span><i class="fa-solid fa-calendar"></i> 2022 – 2026</span>
+              <span class="badge-highlight">CGPA: 8.5 / 10</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+          <div class="edu-body">
+            <h3>Pre-University (Class XII) – Science (PCMB)</h3>
+            <h4>Your PU College Name, City</h4>
+            <p>Karnataka State Board</p>
+            <div class="edu-meta">
+              <span><i class="fa-solid fa-calendar"></i> 2020 – 2022</span>
+              <span class="badge-highlight">Score: 95%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-school-flag"></i></div>
+          <div class="edu-body">
+            <h3>SSLC (Class X)</h3>
+            <h4>Your School Name, City</h4>
+            <p>Karnataka State Board</p>
+            <div class="edu-meta">
+              <span><i class="fa-solid fa-calendar"></i> 2019 – 2020</span>
+              <span class="badge-highlight">Score: 97%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section id="certifications" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">06 /</span> Certifications</h2>
+      <div class="cert-grid">
+
+        <div class="cert-card">
+          <div class="cert-logo"><i class="fa-brands fa-python"></i></div>
+          <div class="cert-body">
+            <h3>Python for Data Science, AI &amp; Development</h3>
+            <p>IBM / Coursera</p>
+            <span class="cert-date">2024</span>
+          </div>
+          <a href="#" class="cert-link" title="View Certificate"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-logo"><i class="fa-solid fa-globe"></i></div>
+          <div class="cert-body">
+            <h3>Responsive Web Design</h3>
+            <p>freeCodeCamp</p>
+            <span class="cert-date">2024</span>
+          </div>
+          <a href="#" class="cert-link" title="View Certificate"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-logo"><i class="fa-solid fa-database"></i></div>
+          <div class="cert-body">
+            <h3>SQL for Data Analysis</h3>
+            <p>HackerRank</p>
+            <span class="cert-date">2023</span>
+          </div>
+          <a href="#" class="cert-link" title="View Certificate"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-logo"><i class="fa-solid fa-microchip"></i></div>
+          <div class="cert-body">
+            <h3>Machine Learning Specialization</h3>
+            <p>DeepLearning.AI / Coursera</p>
+            <span class="cert-date">2025</span>
+          </div>
+          <a href="#" class="cert-link" title="View Certificate"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS ========== -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">07 /</span> Achievements</h2>
+      <div class="achievements-list">
+
+        <div class="achievement-item">
+          <div class="ach-icon"><i class="fa-solid fa-trophy"></i></div>
+          <div class="ach-body">
+            <h3>1st Place – College Hackathon 2024</h3>
+            <p>Won first place among 30+ teams by building a real-time traffic management system using AI and OpenCV.</p>
+          </div>
+        </div>
+
+        <div class="achievement-item">
+          <div class="ach-icon"><i class="fa-solid fa-medal"></i></div>
+          <div class="ach-body">
+            <h3>Runner-Up – State-Level Coding Contest</h3>
+            <p>Secured 2nd place in a state-level competitive programming contest organized by VTU, 2023.</p>
+          </div>
+        </div>
+
+        <div class="achievement-item">
+          <div class="ach-icon"><i class="fa-solid fa-star"></i></div>
+          <div class="ach-body">
+            <h3>5-Star Python on HackerRank</h3>
+            <p>Achieved 5-star gold badge in Python problem solving on HackerRank with 200+ problems solved.</p>
+          </div>
+        </div>
+
+        <div class="achievement-item">
+          <div class="ach-icon"><i class="fa-solid fa-award"></i></div>
+          <div class="ach-body">
+            <h3>Best Project Award – Department Level</h3>
+            <p>Received the Best Project Award for the AI Chatbot project during the 2024 project exhibition.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REFERENCES ========== -->
+  <section id="references" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">08 /</span> References</h2>
+      <div class="ref-grid">
+
+        <div class="ref-card">
+          <div class="ref-avatar">PK</div>
+          <div class="ref-body">
+            <h3>Prof. P. Kumar</h3>
+            <p class="ref-title">Head of IS Department</p>
+            <p class="ref-org">Jyothy Institute of Technology</p>
+            <a href="mailto:p.kumar@jit.edu"><i class="fa-solid fa-envelope"></i> p.kumar@jit.edu</a>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-avatar">AM</div>
+          <div class="ref-body">
+            <h3>Ms. Anita Menon</h3>
+            <p class="ref-title">Project Manager</p>
+            <p class="ref-org">XYZ Tech Solutions</p>
+            <a href="mailto:anita.m@xyztech.com"><i class="fa-solid fa-envelope"></i> anita.m@xyztech.com</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="sec-num">09 /</span> Contact</h2>
+      <p class="section-sub">I'd love to hear from you — feel free to reach out!</p>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:shrinidhi@example.com">shrinidhi@example.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+91XXXXXXXXXX">+91 XXXXXXXXXX</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-linkedin"></i>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-github"></i>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="How can I help?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <p id="form-success" class="form-success" style="display:none;">
+            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2026 Shrinidhi Vittala R — All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:shrinidhi@example.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/yourusername" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+      <a href="#top" class="back-to-top" title="Back to top"><i class="fa-solid fa-chevron-up"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    /* =========================================================
+       DARK MODE — init before paint to avoid flash
+    ========================================================= */
+    (function () {
+      const root   = document.documentElement;
+      const saved  = localStorage.getItem('theme');
+      const prefer = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefer)) {
+        root.setAttribute('data-theme', 'dark');
+      }
+    })();
+
+    /* =========================================================
+       NAV — hamburger & active link
+    ========================================================= */
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.querySelector('nav');
+    hamburger.addEventListener('click', () => nav.classList.toggle('open'));
+    document.querySelectorAll('nav a').forEach(link =>
+      link.addEventListener('click', () => nav.classList.remove('open'))
+    );
+
+    const sections  = document.querySelectorAll('section[id]');
+    const navLinks  = document.querySelectorAll('nav a');
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    function onScroll() {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
+      });
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+      heroParallax();
+    }
+
+    /* =========================================================
+       DARK MODE TOGGLE
+    ========================================================= */
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon   = document.getElementById('theme-icon');
+    const root        = document.documentElement;
+
+    function syncIcon() {
+      const dark = root.getAttribute('data-theme') === 'dark';
+      themeIcon.className = dark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+    }
+    syncIcon();
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = root.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        root.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'light');
+      } else {
+        root.setAttribute('data-theme', 'dark');
+        localStorage.setItem('theme', 'dark');
+      }
+      syncIcon();
+    });
+
+    /* =========================================================
+       HERO NAME — character split reveal
+    ========================================================= */
+    (function splitHeroName() {
+      const el = document.querySelector('.hero-name');
+      if (!el) return;
+      const text = el.textContent;
+      el.textContent = '';
+      [...text].forEach((ch, i) => {
+        const span = document.createElement('span');
+        span.classList.add('char');
+        span.style.animationDelay = (i * 0.035 + 0.2) + 's';
+        span.textContent = ch === ' ' ? '\u00A0' : ch;
+        el.appendChild(span);
+      });
+    })();
+
+    /* =========================================================
+       HERO PARALLAX — avatar 3D tilt on scroll
+    ========================================================= */
+    const avatarCircle = document.querySelector('.avatar-circle');
+    const heroSection  = document.querySelector('.hero');
+
+    function heroParallax() {
+      if (!avatarCircle || !heroSection) return;
+      const heroH  = heroSection.offsetHeight;
+      const scrollY = window.scrollY;
+      const progress = Math.min(scrollY / heroH, 1);          // 0 → 1
+      const rotateX  =  progress * 28;                        // tilt forward
+      const translateZ = -progress * 40;                      // push back
+      avatarCircle.style.transform =
+        `perspective(800px) rotateX(${rotateX}deg) translateZ(${translateZ}px)`;
+    }
+
+    /* =========================================================
+       3D SCROLL REVEAL — IntersectionObserver with perspective
+    ========================================================= */
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll(
+      '.project-card, .timeline-item, .edu-card, .cert-card, .achievement-item, .ref-card'
+    ).forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // Section containers get a lighter reveal
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          // Mark child reveal-3d items with staggered visible
+          e.target.querySelectorAll('.reveal-3d').forEach((el, i) => {
+            setTimeout(() => el.classList.add('visible'), i * 80);
+          });
+          sectionObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.05 });
+
+    document.querySelectorAll('.section').forEach(sec => {
+      // Wrap direct content children in reveal-3d
+      const container = sec.querySelector('.container');
+      if (container) {
+        [...container.children].forEach(child => {
+          if (!child.classList.contains('section-title') &&
+              !child.classList.contains('section-sub')) {
+            child.classList.add('reveal-3d');
+          }
+        });
+      }
+      sectionObserver.observe(sec);
+    });
+
+    /* =========================================================
+       3D MOUSE TILT — project cards
+    ========================================================= */
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect   = card.getBoundingClientRect();
+        const cx     = rect.left + rect.width  / 2;
+        const cy     = rect.top  + rect.height / 2;
+        const dx     = (e.clientX - cx) / (rect.width  / 2);   // -1 to 1
+        const dy     = (e.clientY - cy) / (rect.height / 2);   // -1 to 1
+        const rotY   =  dx * 10;   // max 10 deg
+        const rotX   = -dy * 8;    // max 8 deg
+        card.classList.add('tilt-active');
+        if (card.classList.contains('visible')) {
+          card.style.transform =
+            `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateZ(6px)`;
+        }
+      });
+
+      card.addEventListener('mouseleave', () => {
+        card.classList.remove('tilt-active');
+        if (card.classList.contains('visible')) {
+          card.style.transform =
+            'perspective(900px) rotateX(0deg) rotateY(0deg) translateZ(0)';
+        }
+      });
+    });
+
+    /* =========================================================
+       CONTACT FORM
+    ========================================================= */
+    function handleSubmit(e) {
+      e.preventDefault();
+      const msg = document.getElementById('form-success');
+      msg.style.display = 'flex';
+      e.target.reset();
+      setTimeout(() => { msg.style.display = 'none'; }, 5000);
+    }
+  </script>
+</body>
+</html>
